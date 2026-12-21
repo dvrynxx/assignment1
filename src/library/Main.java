@@ -5,23 +5,19 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-
         System.out.println("=== Books ===");
         Book book1 = new Book();
         Book book2 = new Book("Java Basics", "John Smith", 350, 25.5, true);
         Book book3 = new Book("Clean Code", "Robert Martin", 464, 40.0, true);
         Book book4 = new Book("The Hobbit", "J.R.R. Tolkien", 310, 15.0, false);
-
         System.out.println(book1.getInfo());
         System.out.println(book2.getInfo());
-
         System.out.println("Before: " + book1.getInfo());
         book1.setTitle("Algorithms");
         book1.setAuthor("Thomas Cormen");
         book1.setPages(1300);
         book1.setPrice(60.0);
         System.out.println("After: " + book1.getInfo());
-
         System.out.println("Trying invalid value:");
         book1.setPages(-5);
         System.out.println("Pages are still " + book1.getPages());

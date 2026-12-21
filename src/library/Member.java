@@ -5,7 +5,6 @@ public class Member {
     private int age;
     private int borrowedCount;
     private boolean hasFine;
-
     private static final int MAX_BOOKS = 3;
 
     public Member() {
